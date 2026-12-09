@@ -6,3 +6,8 @@ groq
 python-dotenv
 supabase
 pydantic
+pypdf
+sentence-transformers
+numpy
+python-multipart
+chromadb
