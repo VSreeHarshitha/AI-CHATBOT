@@ -1,28 +1,19 @@
 # Python
 __pycache__/
-*.py[cod]
-*.pyo
+*.pyc
 
 # Virtual Environment
 .venv/
 venv/
-env/
 
-# Environment variables and API keys
+# Environment variables
 .env
-.env.*
-!.env.example
 
-# Streamlit
-.streamlit/secrets.toml
+# ChromaDB
+chroma_db/
 
 # IDE
 .vscode/
-.idea/
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
+# Cache
+.cache/
